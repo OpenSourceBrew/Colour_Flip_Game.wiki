@@ -13,7 +13,7 @@ Colour Flip - tai 2D nuotykių vieno žaidėjo žaidimas, kuriame pasiklydęs Pe
 ## Techninis aprašymas
 Žaidimas buvo sukurtas naudojantis žaidimų kūrimo programa "Godot". Projekto valdymui ir komandos darbui buvo pasitelktos priemonės: "JIRA", "Discord".
 
-Pagrindinis projekto techninis reikalavimas - sukurti 2D tipo platformer žaidimą, kuris turėtų lygių sistemą, veikėjas būtų valdomas su klaviatūros mygtukais.
+Pagrindinis projekto techninis reikalavimas - sukurti 2D tipo platformer žaidimą, kuris turėtų lygių sistemą, veikėjas būtų valdomas su klaviatūros klavišais.
 
 Įgyvendintos užduotys:
 * Veikėjas gali šokinėti, judėti pirmyn - atgal;
@@ -36,11 +36,24 @@ Pagrindinis projekto techninis reikalavimas - sukurti 2D tipo platformer žaidim
 Atsidarius žaidimą, matomas Pagrindinis Menu langas.
 (forke)
 
+Norint pradėti žaidimą, reikia paspausti mygtuką ,,Pradėti žaidimą".?????
 
+................
 
 
 
 
 ## Žaidimo taisyklės
+
+* Norint pereiti lygį, reikia pasiekti lygio scenos galą ir pereiti per portalą į kitą lygį. Iš viso yra 12 lygių.
+* Veikėjas gali judėti kryptimis: dešinę ("D" arba →), kairę("A" arba ←) ir pašokti į viršų ("W" arba "Space").
+* Žaidėjas gali paspausti "Shift" klavišą ir pakeisti veikėjo gravitaciją iš traukimo žemyn į traukimo aukštyn arba atvirkščiai.
+* Veikėjas turi nustatytų gyvybių sistemą: užlipus ant netinkamos spalvos bloko, prarandama viena gyvybė ir žaidėjas turi pradėti dabartinį lygį iš naujo. Išnaudojus visas gyvybes, veikėjas galutinai miršta ir žaidėjas gali pasirinkti: pradėti žaidimą visiškai iš naujo arba grįžti į pradinį Menu langą.
+* Per visą žaidimą galima surinkti tris papildomas širdutes, norint atgauti prarastas gyvybes. (Širdutės fotkę įdėti).
+* Norint sustabdyti žaidimą, reikia paspausti "Esc" klavišą.
+
+
+
+
 
 ***
