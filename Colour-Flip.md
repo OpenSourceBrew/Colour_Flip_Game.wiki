@@ -26,9 +26,6 @@ Pagrindinis projekto techninis reikalavimas - sukurti 2D platformer tipo žaidim
 * Suprogramuota lygių perėjimo (portalo) mechanika.
 * Sukurtas pradinis Menu, Instrukcijų, Istorijos, Pauzės, Mirties bei Laimėjimo langai su jų funkcionalumais (veikiantys mygtukai, leidžiantys įeiti, išeiti iš žaidimo, sugrįžti atgal į žaidimą, paleisti jį iš naujo).
 
-## Architektūra
-...........
-
 ## Projekto testavimas
 ![Ekrano kopija 2025-05-07 205958](https://github.com/user-attachments/assets/a7e1d27f-1e77-4923-9d2d-c90451f8468f)
 ![Ekrano kopija 2025-05-07 210148](https://github.com/user-attachments/assets/11254e40-b871-46dc-a7bb-b34f6bf16dab)
