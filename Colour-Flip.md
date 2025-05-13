@@ -8,7 +8,7 @@ Kauno technologijos universiteto, Informatikos fakulteto, IFZ-3/3 grupės studen
 * Marijus Domskis
 
 ## Projekto aprašymas
-Colour Flip - tai 2D nuotykių žanro vieno žaidėjo žaidimas, kuriame pasiklydęs Pelėdukas bando ieškoti išėjimo iš gilių urvų. Juose galima išvysti ir žėrinčių įvairiaspalvių kristalų, ir pražūtingų aštrių prarajų. Čia taip pat slypi ir paslaptinga gravitacijos galia, kuria Pelėdukas gali pasinaudoti, pasiekiant urvų papėdes. Žaidimas skirtas Windows operacinei sistemai, veikėjo valdymas yra suderinamas ir klaviatūrai, ir žaidimų pulteliui.
+Colour Flip - tai 2D nuotykių žanro vieno žaidėjo žaidimas, kuriame pasiklydęs Pelėdukas bando ieškoti išėjimo iš gilių urvų. Juose galima išvysti ir žėrinčių įvairiaspalvių kristalų, ir pražūtingų aštrių prarajų. Čia taip pat slypi ir paslaptinga gravitacijos galia, kuria Pelėdukas gali pasinaudoti, pasiekiant aukštas urvų papėdes. Žaidimas skirtas Windows operacinei sistemai, veikėjo valdymas yra suderinamas ir klaviatūrai, ir žaidimų pulteliui.
 
 ## Techninis aprašymas
 Žaidimas buvo sukurtas naudojantis žaidimų kūrimo programa "Godot". Projekto valdymui ir komandos darbui buvo pasitelktos priemonės: "JIRA", "Discord".
