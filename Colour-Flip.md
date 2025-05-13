@@ -42,7 +42,7 @@ Jame galima pasirinkti nueiti į Instrukcijų langą.
 Čia yra nurodomos pagrindinės veikėjo valdymo komandos:
 * judėti į dešinę ("D" arba →);
 * judėti į kairę("A" arba ←);
-* pašokti į viršų ("W" arba "Space");
+* pašokti į viršų ("W", "Space" arba ↑);
 * pakeisti gravitaciją ("Shift" arba "Enter");
 ![image](https://github.com/user-attachments/assets/9ff12e6b-2459-4485-ade9-1ea2ddef9296)
 
