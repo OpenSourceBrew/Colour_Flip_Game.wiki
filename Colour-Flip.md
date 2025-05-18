@@ -41,6 +41,7 @@ Jame galima pasirinkti nueiti į Instrukcijų langą.
 * judėti į kairę("A" arba ←);
 * pašokti į viršų ("W", "Space" arba ↑);
 * pakeisti gravitaciją ("Shift" arba "Enter");
+
 ![image](https://github.com/user-attachments/assets/9ff12e6b-2459-4485-ade9-1ea2ddef9296)
 
 Menu lange paspaudus mygtuką „Pradėti žaidimą“, pasirodys Istorijos langas, kur darkart paspaudus tą patį mygtuką, žaidėjas pradės žaisti.
@@ -48,6 +49,12 @@ Menu lange paspaudus mygtuką „Pradėti žaidimą“, pasirodys Istorijos lang
 
 Žaidimas prasideda pirmame lygyje, kurį įveikus lygio gale reikia pereiti per portalą, kad žaidėjas patektų į kitą lygį.
 ![image](https://github.com/user-attachments/assets/e106cd40-1e6f-4ec0-bfd7-dcbd886d9806)
+
+Iš viso žaidimas turi 12 skirtingų lygių, kurie tampa vis sudėtingesni didėjant lygiams.
+![image](https://github.com/user-attachments/assets/6de99465-5feb-44f5-b565-f448871d6308)
+![image](https://github.com/user-attachments/assets/8668f271-d44f-4799-95a6-95e7f3553318)
+![image](https://github.com/user-attachments/assets/2f75dba0-94c1-4e5d-990f-e1ae856e2918)
+![image](https://github.com/user-attachments/assets/e9e5fea7-c08a-4698-bb0d-552e2795a629)
 
 Žaidimo veikėjas iš viso turi 10 gyvybių. Kai jas visas praranda žaidimo metu, žaidėjui iškrenta Mirties langas, kuriame jis gali pasirinkti pradėti žaidimą iš naujo arba grįžti į pagrindinį Menu langą. 
 ![image](https://github.com/user-attachments/assets/fc58c591-8d21-4ead-acb6-bbf8ffe7bf73)
